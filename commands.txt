@@ -1,3 +1,0 @@
-i am practising commands in git.
-
-this is interesting to learn
